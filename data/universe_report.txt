@@ -9,7 +9,7 @@
   EBA 2021: 110 banks, years [np.int64(2020), np.int64(2021)] (2s)
   EBA 2022: 115 banks, years [np.int64(2021), np.int64(2022)] (2s)
   EBA 2023: 113 banks, years [np.int64(2022), np.int64(2023)] (2s)
-  EBA 2024: 113 banks, years [np.int64(2023), np.int64(2024)] (2s)
+  EBA 2024: 113 banks, years [np.int64(2023), np.int64(2024)] (3s)
   EBA 2025: 108 banks, years [np.int64(2024), np.int64(2025)] (2s)
   EBA: saved 148 banks to eba_sizes.csv for future cloud runs
 3/5 SEC filings (US, CH, JP, CA, UK and EU ADRs) ...
